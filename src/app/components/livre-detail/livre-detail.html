@@ -1,0 +1,193 @@
+<div class="min-h-screen bg-gradient-to-b from-rose-50 to-white py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+      <!-- Bouton retour -->
+      <a (click)="retourner()" class="mb-8 inline-flex items-center gap-2 text-rose-600 hover:text-rose-700 font-medium transition-colors cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+        </svg>
+        Retour à la bibliographie
+      </a>
+  
+      <!-- Contenu principal -->
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <div class="grid md:grid-cols-2 gap-8 md:gap-12 p-8 md:p-12">
+          
+         <!-- Couverture -->
+         <div class="flex justify-center items-start">
+            <div class="w-full max-w-lg">
+              <!-- Image principale -->
+              <div class="relative mb-4">
+                <img 
+                  [src]="imageActive" 
+                  [alt]="livre.titre"
+                  class="w-full rounded-lg shadow-2xl cursor-pointer"
+                  (click)="ouvrirLightbox(imageActive)">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-lg pointer-events-none"></div>
+              </div>
+              
+            <!-- Vignettes -->
+            <div class="grid grid-cols-5 gap-2">
+            <div *ngFor="let image of livre.images; let i = index"
+                    class="relative aspect-square rounded-md overflow-hidden cursor-pointer transition-all duration-200 hover:opacity-75 border-2 h-16 w-16"
+                    [class.border-rose-500]="imageActive === image"
+                    [class.border-transparent]="imageActive !== image"
+                    (click)="changerImage(image)">
+                <img [src]="image" 
+                    [alt]="livre.titre + ' - Image ' + (i + 1)"
+                    class="w-full h-full object-cover">
+            </div>
+            </div>
+            </div>
+          </div>
+  
+          <!-- Infos -->
+          <div class="flex flex-col">
+            <!-- Badge tome -->
+            <span class="inline-flex w-fit text-xs font-medium text-rose-600 uppercase tracking-wider bg-rose-50 px-3 py-1 rounded-full mb-3">
+              Tome {{ livre.tome }} • {{ livre.saga }}
+            </span>
+  
+            <!-- Titre -->
+            <h1 class="text-4xl font-serif font-bold text-gray-900 mb-2">
+              {{ livre.titre }}
+            </h1>
+  
+            <!-- Auteur -->
+            <p class="text-lg text-gray-600 font-serif mb-6">
+              par {{ livre.auteur }}
+            </p>
+  
+            <!-- Prix, note et bouton achat regroupés -->
+            <div class="mb-6 pb-6 border-b border-gray-200">
+              <div class="flex items-center justify-between mb-4">
+                <!-- Prix -->
+                <div class="text-3xl font-bold text-rose-600">
+                  {{ livre.prix | number:'1.2-2' }}€
+                </div>
+                
+                <!-- Note et avis -->
+                <div class="flex items-center gap-2">
+                  <span class="text-xl font-bold text-rose-600">{{ livre.note }}</span>
+                  <div class="flex gap-0.5">
+                    <span class="text-rose-500 text-sm" *ngFor="let _ of [1,2,3,4,5]">★</span>
+                  </div>
+                  <span class="text-gray-500 text-sm">({{ livre.avis | number:'1.0-0' }})</span>
+                </div>
+              </div>
+              
+              <!-- Bouton achat -->
+              <a [href]="livre.amazonUrl" 
+                 target="_blank" rel="noopener noreferrer"
+                 class="block w-full px-6 py-3 bg-rose-500 text-white text-center rounded-lg hover:bg-rose-600 transition-colors duration-200 font-medium shadow-md hover:shadow-lg">
+                Acheter sur Amazon
+              </a>
+            </div>
+  
+            <!-- Synopsis complet -->
+            <p class="text-gray-700 leading-relaxed mb-8 text-justify">
+              {{ livre.synopsisComplet }}
+            </p>
+  
+            <!-- Infos techniques -->
+            <div class="space-y-2.5 mb-8 pb-8">
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600">Éditeur</span>
+                <span class="font-medium text-gray-900">{{ livre.editeur }}</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600">Pages</span>
+                <span class="font-medium text-gray-900">{{ livre.pages }}</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600">Langue</span>
+                <span class="font-medium text-gray-900">{{ livre.langue }}</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600">ISBN</span>
+                <span class="font-medium text-gray-900 font-mono text-xs">{{ livre.isbn }}</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span class="text-gray-600">Année</span>
+                <span class="font-medium text-gray-900">{{ livre.annee }}</span>
+              </div>
+              <div class="flex justify-between text-sm items-start">
+                <span class="text-gray-600">Genres</span>
+                <div class="flex flex-wrap gap-1.5 justify-end max-w-lg">               
+                  <span *ngFor="let genre of livre.genresPrincipaux" 
+                        class="px-2.5 py-1 bg-rose-100 text-rose-700 rounded-full text-xs font-medium inline-flex items-center">
+                    {{ genre }}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<!-- À ajouter après la fermeture de la div "bg-white rounded-2xl shadow-lg overflow-hidden" -->
+
+<!-- Section Avis des lecteurs -->
+<div class="mt-12 bg-white rounded-2xl shadow-lg overflow-hidden">
+    <div class="p-8 md:p-12">
+      <!-- En-tête de la section -->
+      <div class="mb-8">
+        <h2 class="text-3xl font-serif font-bold text-gray-900 mb-2">
+          Avis des lecteurs
+        </h2>
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl font-bold text-rose-600">{{ livre.note }}</span>
+            <div class="flex gap-0.5">
+              <span class="text-rose-500 text-lg" *ngFor="let _ of [1,2,3,4,5]">★</span>
+            </div>
+          </div>
+          <span class="text-gray-600">Basé sur {{ livre.avis }} avis</span>
+        </div>
+      </div>
+  
+      <!-- Liste des avis -->
+      <div class="space-y-6" *ngIf="livre.avisLecteurs && livre.avisLecteurs.length > 0">
+        <div *ngFor="let avis of livre.avisLecteurs" class="border-b border-gray-200 pb-6 last:border-0">
+          <div class="flex items-start justify-between mb-3">
+            <div>
+              <h3 class="font-semibold text-gray-900">{{ avis.auteur }}</h3>
+              <div class="flex items-center gap-2 mt-1">
+                <div class="flex gap-0.5">
+                  <span *ngFor="let i of [1,2,3,4,5]" 
+                        class="text-sm"
+                        [class.text-rose-500]="i <= avis.note"
+                        [class.text-gray-300]="i > avis.note">★</span>
+                </div>
+                <span class="text-gray-500 text-sm">• {{ avis.date }}</span>
+              </div>
+            </div>
+          </div>
+          <h4 class="font-medium text-gray-900 mb-2">{{ avis.titre }}</h4>
+          <p class="text-gray-700 leading-relaxed">
+            {{ avis.contenu }}
+          </p>
+        </div>
+      </div>
+  
+      <!-- Message si aucun avis -->
+      <div *ngIf="!livre.avisLecteurs || livre.avisLecteurs.length === 0" 
+           class="text-center py-12 text-gray-500">
+        <p>Aucun avis pour le moment. Soyez le premier à donner votre avis !</p>
+      </div>
+  
+      <!-- Lien voir plus -->
+      <div class="mt-8 text-center">
+        <a [href]="livre.tousLesAvisUrl" 
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-6 py-3 border-2 border-rose-500 text-rose-500 rounded-lg hover:bg-rose-50 transition-colors duration-200 font-medium">
+          Voir tous les avis ({{ livre.avis }})
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4" stroke="currentColor" stroke-width="0.5">
+            <path fill-rule="evenodd" d="M15.75 2.25H21a.75.75 0 0 1 .75.75v5.25a.75.75 0 0 1-1.5 0V4.81L8.03 17.03a.75.75 0 0 1-1.06-1.06L19.19 3.75h-3.44a.75.75 0 0 1 0-1.5Zm-10.5 4.5a1.5 1.5 0 0 0-1.5 1.5v10.5a1.5 1.5 0 0 0 1.5 1.5h10.5a1.5 1.5 0 0 0 1.5-1.5V10.5a.75.75 0 0 1 1.5 0v8.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V8.25a3 3 0 0 1 3-3h8.25a.75.75 0 0 1 0 1.5H5.25Z" clip-rule="evenodd" />
+          </svg>     
+        </a>
+      </div>
+    </div>
+  </div>
+  </div>

@@ -1,0 +1,20 @@
+[
+    {
+      "id": 1,
+      "date": "25 Octobre 2025",
+      "title": "🎧 La B.O. de L’Affaire David Bowie (1) : un roman qui s’écoute. Un vrai read & rock !",
+      "category": "Publication",
+      "excerpt": "Découvrez Tenderness, le premier titre des Ross, le groupe culte né dans le roman — et devenu réalité. Interprété par Lou Glamorgan et Iris Koshlev.",
+      "image": "/img/actus/micro.png",
+      "lien": "https://drive.google.com/uc?export=download&id=1yIzPF6Dk9OO6etyocs8HdjUcUGCCjeqJ"
+    },
+    {
+      "id": 2,
+      "date": "14 Novembre 2025",
+      "title": "Sortie de L'Affaire David Bowie (1)",
+      "category": "Publication",
+      "excerpt": "Sortie du deuxième tome de la saga Les Descendantes, L'Affaire David Bowie (1). Disponible sur Amazon dès maintenant !",
+      "image": "/img/bowie.jpg",
+      "lien": "/livre/2"
+    }
+  ]

@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "titre": "Marilyn m'assassine",
+    "tome": 1,
+    "saga": "Les Descendantes",
+    "auteur": "Lou Glamorgan",
+    "couverture": "/img/marilyn.jpg",
+    "images": [
+            "/img/marilyn.jpg",
+            "/img/marilyn3d/broche.png",
+            "/img/marilyn3d/ipad.png",
+            "/img/marilyn3d/kindle.png",
+            "/img/marilyn3d/relie.png"
+          ],      
+    "synopsis": "Été 1962. Les sœurs Berger tiennent un salon de coiffure glamour…",
+    "synopsisComplet": "Été 1962, 40° à l'ombre, la France suffoque. Dans une petite station balnéaire au bord de l'Atlantique, les sœurs Berger tiennent un salon de coiffure glamour. Annabelle, la jolie cadette, est fan de Marilyn Monroe dont elle se sent proche comme d'une âme sœur. Sexy et borderline, elle rêve d'Amérique, de gloire et de cinéma. Claire, la vigilante, veille sur elle depuis la chute mortelle de leur mère dans l'escalier de la cave. Mais ce dimanche 5 août, tout bascule : à la radio, Annabelle apprend le suicide de son idole et sa raison vacille. Tout s'embrase. Quand son amour d'enfance pousse la porte du salon, il est peut-être déjà trop tard… Possédée par la voix de Norma Jeane, jusqu'où Annabelle ira-t-elle dans sa folie meurtrière ?",
+    "annee": 2025,
+    "pages": 246,
+    "editeur": "Lou Glamorgan",
+    "isbn": "978-2959524608",
+    "prix": 19.90,
+    "note": 4.6,
+    "avis": 60,
+    "genresPrincipaux": ["Thriller", "Psychologique", "Fiction historique", "Drame familial"],
+    "langue": "Français",
+    "amazonUrl": "https://amzn.eu/d/4WfWsxN",
+    "tousLesAvisUrl": "https://www.amazon.fr/dp/2959524608#averageCustomerReviewsAnchor",
+    "avisLecteurs": [
+      {
+        "auteur": "La fée bleu 28",
+        "note": 5,
+        "date": "16 juin 2025",
+        "titre": "Une lecture excellente.",
+        "contenu": "Vous êtes prêt ?? Go on remonte le temps jusqu’aux années 60, vous me suivez ? Entre suspens et rebondissements, nous allons suivre les aventures de deux sœurs » spéciale » dans un village ou les apparences sont trompeuses. Un thriller palpitant, une plume addictive avec en second plan Marylin Monroe, une belle réussite. J’ai trouvé que l’alternance des voix et des chapitres donnait un plus à notre lecture. J’ai adoré ma lecture et j’ai hâte de lire la suite. Un excellent roman pour votre été !!"
+      },
+      {
+        "auteur": "Suzette.in.books",
+        "note": 5,
+        "date": "1 mai 2025",
+        "titre": "Plongez au cœur des années 60",
+        "contenu": "Ce livre nous plonge parfaitement dans les années 60. Lou Glamorgan installe avec brio son environnement, on voyage dans le temps c'est incroyable! Les personnages atypiques nous plongent dans un état de questionnement perpétuel, il va se passer un truc, il va se passer un truc, il va se passer un truc. On lit en suspens, la tension est palpable tout le long. Structurellement, le livre est parfait, les chapitres sont courts, j'ai navigué au cœur d'une semaine complète. La plume est fluide et agréable. Les descriptions parfaitement dosées pour ma part. Je n'ai ressenti aucune longueur, j'étais à fond dedans dans l'attente de la chute. Ce livre est à la fois calme et abominablement stressant. J'ai adoré l'univers, l'époque et ce que Lou a transmis. J'ai beaucoup aimé ce livre, cette histoire."
+      },
+      {
+        "auteur": "Les_lectures_de_juliie",
+        "note": 5,
+        "date": "8 mars 2025",
+        "titre": "Un roman captivant",
+        "contenu": "Ce roman qui se déroule dans les années 60, a tout de suite retenu mon attention. J’adore les romans se déroulant sur cette période et quand en plus l’histoire est pleine de mystère et de suspens, c’est un sans-faute ! J’ai vraiment adoré cette lecture. J’ai tout de suite accroché avec la plume fluide et immersive de #louglamorgan. On est totalement immergé dans l’ambiance des années 60, dans la vie de ce petit village ou tout le monde se connaît et où les secrets sont bien gardés. J’ai été happée durant toute ma lecture. Je ne savais vraiment pas où l’auteur aller m’emmener et au fil des pages j’ai vu se dessiner cette histoire absolument unique."
+      },
+      {
+        "auteur": "Ness Ca",
+        "note": 5,
+        "date": "10 mai 2025",
+        "titre": "Un roman psychologique époustouflant !",
+        "contenu": "Quelle belle découverte !! Le titre ainsi que le résumé m'avaient clairement donné envie d'en savoir plus sur ce roman qui m'avait directement interpellé. Et j'ai bien fait, la découverte fut merveilleuse et la plume de Lou Glamorgan envoûtante. Ce drama psycho familial montent en puissance au fil des chapitres... Les révélations sont faites crescendo et le lecteur ne peut en deviner à l'avance le dénouement. L'amour est au-delà des limites, des frontières. Le final est époustouflant, mémorable et magnifique en quelque sorte par cet amour inéluctable et incommensurable. J'ai vraiment hâte de découvrir le prochain tome qui pour moi sera un autre histoire mais avec les mêmes thèmes abordés avec des aspects différents...mais je peux me tromper !"
+      },
+      {
+        "auteur": "Le Monde de Marie",
+        "note": 4,
+        "date": "25 avril 2025",
+        "titre": "Un excellent thriller psychologique",
+        "contenu": "Un thriller psychologique qui commence en douceur pour peu à peu nous plonger dans une folie aussi déchirante que dangereuse. Une folie bâtie sur l'héritage, parce que le mal de l'une se transmet à l'autre, sur l'oubli de sa propre personnalité pour se mettre dans la peau d'une autre. Je vous l'assure, c'est très astucieusement mené par l'auteure. Un récit qui tient en haleine tant on a peur de la suite. (…) La fin m';a totalement surprise. Elle est horrible et, en même temps, j'y ai trouvé quelque chose de profondément beau et poignant. Un thriller psychologique qui se dévore et que j'ai trouvé excellent."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "titre": "L'Affaire David Bowie (1)",
+    "tome": 2,
+    "saga": "Les Descendantes",
+    "auteur": "Lou Glamorgan",
+    "couverture": "/img/bowie.jpg",
+    "images": [
+            "/img/bowie.jpg",
+            "/img/bowie3d/broche.png",
+            "/img/bowie3d/ipad.png",
+            "/img/bowie3d/kindle.png",
+            "/img/bowie3d/relie.png"
+          ],
+    "synopsis": "Elle a construit sa vie sur un mensonge… mais les fantômes du rock refusent de se taire...",
+    "synopsisComplet": "Derrière les murs de sa villa surplombant la mer, Diane cache un secret. Ancienne chanteuse de The Ross, girls band flamboyant des années 1990, elle est devenue Di Ana : une icône du développement personnel, suivie par des millions de fans, modèle de réussite et d'harmonie. Une vie parfaite. Peut-être trop parfaite… Tout bascule lorsque Brigid sonne à sa porte : sa mère, l'ancienne claviériste du groupe, a disparu. Pour Diane, le passé se referme comme un piège. Cette nouvelle affaire réveille le souvenir d'Angus, son âme damnée, chanteur rival aux yeux vairons comme Bowie. Disparu lui aussi, après un concert légendaire de juin 1994. Un cold case jamais élucidé. Avec Brigid, ce sont 12 cassettes VHS oubliées depuis trente ans qui ressurgissent. Ensemble, elles visionnent les images d'une époque électrique où The Ross, cinq jeunes femmes soudées par une sororité explosive, rêvait de conquérir le monde du rock, dominé par les hommes. Et si ces cassettes détenaient la clé de ces deux disparitions. Et si la vérité menaçait de tout détruire ?",
+    "annee": 2025,
+    "pages": 351,
+    "editeur": "Lou Glamorgan",
+    "isbn": "978-2959524622 ",
+    "prix": 19.90,
+    "note": 5,
+    "avis": 0,
+    "genresPrincipaux": ["Thriller", "Psychologique", "Fiction historique", "Drame familial"],
+    "langue": "Français",
+    "amazonUrl": "https://www.amazon.fr/LAFFAIRE-DAVID-BOWIE-psychologique-Descendantes/dp/2959524624/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=5PSKKI2225K1&dib=eyJ2IjoiMSJ9.zR019q7bz2TWbVI2jw8hl6jP2NI5nr3AC1NEw-lX6oo3vmjR7N2BxncQGjtIRhe9VReqnf1uTHDeqk81SujHYO0ak49EJubwPWkIAeMxfeyHQ0_Sg36DVY4hj3IfTF6Y4mfA_BysHd4Ba9K0Q0DaWyU4eWzDkG7-MZvwJOP0RUGXRNd4LuvVvGKl-FYXzZzU5aAxstqMygFGzyy6g_EDvZi9ihs5v2LfWBXZhbM4S51216tT1i60nUdubPkIAPqXBEmV8cqDb_mJV1X6LzgBwaTEqHoY7lE2sB8GqRiECi8.1ayU6yhlfikNUEF5BObMI3xZ189v5ED4zg6Ig0hDujY&dib_tag=se&keywords=l%27affaire+david+bowie&qid=1763319691&sprefix=l%27affaire+david+bowie%2Caps%2C76&sr=8-1",
+    "tousLesAvisUrl": "https://www.amazon.fr/LAFFAIRE-DAVID-BOWIE-psychologique-Descendantes/dp/2959524624/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=5PSKKI2225K1&dib=eyJ2IjoiMSJ9.zR019q7bz2TWbVI2jw8hl6jP2NI5nr3AC1NEw-lX6oo3vmjR7N2BxncQGjtIRhe9VReqnf1uTHDeqk81SujHYO0ak49EJubwPWkIAeMxfeyHQ0_Sg36DVY4hj3IfTF6Y4mfA_BysHd4Ba9K0Q0DaWyU4eWzDkG7-MZvwJOP0RUGXRNd4LuvVvGKl-FYXzZzU5aAxstqMygFGzyy6g_EDvZi9ihs5v2LfWBXZhbM4S51216tT1i60nUdubPkIAPqXBEmV8cqDb_mJV1X6LzgBwaTEqHoY7lE2sB8GqRiECi8.1ayU6yhlfikNUEF5BObMI3xZ189v5ED4zg6Ig0hDujY&dib_tag=se&keywords=l%27affaire+david+bowie&qid=1763319691&sprefix=l%27affaire+david+bowie%2Caps%2C76&sr=8-1",
+    "avisLecteurs": []
+  }
+]

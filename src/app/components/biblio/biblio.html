@@ -1,0 +1,113 @@
+<div class="min-h-screen bg-gradient-to-b from-rose-50 to-white py-16 px-4">
+    
+    <!-- Section Saga Les Descendantes -->
+    <div class="max-w-4xl mx-auto px-4 mb-20">
+        <div class="relative overflow-hidden">
+          <!-- Background décoratif -->
+          <div class="absolute inset-0 bg-gradient-to-br from-rose-100/30 via-orange-50/20 to-transparent rounded-3xl"></div>
+          
+          <div class="relative py-8 px-6 md:px-12">
+            <!-- Badge "Saga" -->
+            <div class="flex justify-center mb-4">
+              <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-white rounded-full shadow-sm border border-rose-200">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-3.5 h-3.5 text-rose-500">
+                    <path d="M11.25 4.533A9.707 9.707 0 0 0 6 3a9.735 9.735 0 0 0-3.25.555.75.75 0 0 0-.5.707v14.25a.75.75 0 0 0 1 .707A8.237 8.237 0 0 1 6 18.75c1.995 0 3.823.707 5.25 1.886V4.533ZM12.75 20.636A8.214 8.214 0 0 1 18 18.75c.966 0 1.89.166 2.75.47a.75.75 0 0 0 1-.708V4.262a.75.75 0 0 0-.5-.707A9.735 9.735 0 0 0 18 3a9.707 9.707 0 0 0-5.25 1.533v16.103Z" />
+                </svg>
+                <span class="text-xs font-medium text-rose-600">La Saga</span>
+              </span>
+            </div>
+            
+            <!-- Titre -->
+            <h3 class="text-3xl md:text-4xl font-serif font-bold text-center mb-6 bg-gradient-to-r from-rose-600 to-orange-500 bg-clip-text text-transparent">
+              <i>Les Descendantes</i>
+            </h3>
+    
+            <!-- Question centrale stylisée -->
+            <div class="flex items-center justify-center py-4">
+                <div class="text-center max-w-2xl">
+                  <p class="text-xl md:text-2xl font-serif text-gray-900">
+                    Entre thriller domestique et fresque familiale.
+                  </p>
+                </div>
+              </div>
+            
+            <!-- Contenu condensé -->
+            <div class="max-w-3xl mx-auto space-y-5 text-gray-700">
+              <p class="text-base md:text-lg leading-relaxed text-center">
+                Sept femmes, un secret qui traverse les générations. <br>
+                Entre mensonges, héritage et désir, <em>Les Descendantes</em> explore la part obscure du féminin. <br>
+                Car rien ne disparaît vraiment… pas même ce que nos mères ont voulu taire. <br>
+              </p>
+              
+            </div>
+            
+            <!-- CTA final -->
+            <div class="mt-6 text-center">
+              <p class="text-xl md:text-2xl font-serif font-bold text-rose-600 italic">
+                Et vous, de qui êtes-vous la descendante ?
+              </p>
+            </div>
+    
+            <!-- Encadré discret -->
+            <div class="mt-8 max-w-3xl mx-auto">
+              <div class="bg-white/60 backdrop-blur-sm border border-rose-100 rounded-xl px-6 py-4">
+                <p class="text-sm text-gray-600 leading-relaxed">
+                  <span class="text-rose-500 mr-1">✓</span> Des personnages féminins puissants et inoubliables
+                  <span class="text-rose-500 mx-1">✓</span> Une ambiance à la Liane Moriarty
+                  <span class="text-rose-500 mx-1">✓</span> Des tomes compagnons, à lire séparément ou dans l'ordre
+                  <span class="text-rose-500 mx-1">✓</span> Une fresque familiale immersive
+                  <span class="text-rose-500 mx-1">✓</span> Des secrets de famille qui vous hanteront
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Livres -->
+      <div class="max-w-6xl mx-auto px-4 space-y-16 mb-16">
+        <div *ngFor="let livre of livres; let i = index" 
+             class="flex flex-col md:flex-row gap-12 items-center"
+             [class.md:flex-row-reverse]="i % 2 === 1">
+          
+          <!-- Couverture portrait -->
+          <div class="w-full md:w-96 flex-shrink-0">
+            <img [src]="livre.couverture" 
+                 [alt]="'Couverture ' + livre.titre" 
+                 class="w-full h-auto rounded-lg shadow-2xl hover:shadow-3xl transition-shadow duration-300">
+          </div>
+          
+          <!-- Détails du livre -->
+          <div class="flex-1 flex flex-col justify-center max-w-xl">
+            <div class="mb-2">
+              <span class="text-xs font-medium text-rose-500 uppercase tracking-wider">Tome {{ livre.tome }}</span>
+            </div>
+            
+            <h3 class="text-3xl font-serif font-bold text-gray-900 mb-4">
+              {{ livre.titre }}
+            </h3>
+            
+            <p class="text-gray-700 mb-6 leading-relaxed text-base">
+              {{ livre.synopsis }}
+            </p>
+            
+            <div class="flex items-center gap-6 mb-6 text-sm text-gray-500">
+              <span>{{ livre.annee }}</span>
+              <span>{{ livre.pages }} pages</span>
+              <span class="text-rose-500 font-medium">★★★★★</span>
+            </div>
+            
+            <div class="flex gap-4">
+              <a [href]="livre.amazonUrl" target="_blank" rel="noopener noreferrer"
+                 class="px-6 py-3 bg-rose-400 text-white text-center rounded-lg hover:bg-rose-500 transition-colors duration-200 font-medium">
+                Acheter
+              </a>
+              <a [routerLink]="['/livre', livre.id]" 
+                 class="px-6 py-3 border-2 border-rose-400 text-rose-500 text-center rounded-lg hover:bg-stone-50 transition-colors duration-200 font-medium">
+                En savoir plus
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>

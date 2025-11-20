@@ -1,0 +1,61 @@
+<div class="min-h-screen bg-gradient-to-b from-rose-50 to-white py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <!-- En-tête -->
+      <div class="text-center mb-12">
+        <h1 class="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4">
+          Actualités
+        </h1>
+        <div class="w-24 h-1 bg-gradient-to-r from-rose-500 to-orange-400 mx-auto rounded-full"></div>
+      </div>
+  
+      <!-- Liste des articles -->
+      <div class="space-y-8">
+        <article *ngFor="let article of articles; let i = index" 
+                 class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <div class="md:flex" [class.md:flex-row-reverse]="i % 2 !== 0">
+            <div class="md:w-2/5 relative overflow-hidden">
+              <img 
+                [src]="article.image" 
+                [alt]="article.title"
+                class="w-full h-64 md:h-full max-h-96 object-cover hover:scale-105 transition-transform duration-300">
+            </div>
+            <div class="md:w-3/5 p-8 md:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-4 mb-3">
+                  <span class="text-sm font-medium px-3 py-1 rounded-full" 
+                        [ngClass]="getCategoryColor(article.category)">
+                    {{ article.category }}
+                  </span>
+                  <time class="text-sm text-gray-500">{{ article.date }}</time>
+                </div>
+                <h2 class="text-2xl font-serif font-bold text-gray-900 mb-3">
+                  {{ article.title }}
+                </h2>
+                <p class="text-gray-700 leading-relaxed mb-6">
+                  {{ article.excerpt }}
+                </p>
+                <a [href]="article.lien" 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-5 py-2.5 bg-rose-500 text-white rounded-lg hover:bg-rose-600 transition-colors duration-200 font-medium text-sm shadow-md hover:shadow-lg">
+                  Voir l'actualité
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-4" stroke="currentColor" stroke-width="0.5">
+                    <path fill-rule="evenodd" d="M15.75 2.25H21a.75.75 0 0 1 .75.75v5.25a.75.75 0 0 1-1.5 0V4.81L8.03 17.03a.75.75 0 0 1-1.06-1.06L19.19 3.75h-3.44a.75.75 0 0 1 0-1.5Zm-10.5 4.5a1.5 1.5 0 0 0-1.5 1.5v10.5a1.5 1.5 0 0 0 1.5 1.5h10.5a1.5 1.5 0 0 0 1.5-1.5V10.5a.75.75 0 0 1 1.5 0v8.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V8.25a3 3 0 0 1 3-3h8.25a.75.75 0 0 1 0 1.5H5.25Z" clip-rule="evenodd" />
+                  </svg>         
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+  
+      <!-- CTA -->
+      <div class="mt-16 text-center">
+        <p class="text-gray-600 mb-4">Restez informé de mes dernières actualités</p>
+        <a href="mailto:contact@louglamorgan.fr" 
+           class="inline-block px-6 py-3 bg-rose-500 text-white rounded-lg hover:bg-rose-600 transition-colors duration-200 font-medium shadow-md hover:shadow-lg">
+          Me contacter
+        </a>
+      </div>
+    </div>
+  </div>
